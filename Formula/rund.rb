@@ -1,7 +1,7 @@
 class Rund < Formula
-  version "0.0.13"
+  version "0.0.15"
   url "https://github.com/darwin-containers/rund/archive/refs/tags/#{version}.zip"
-  sha256 "470cd94a45a07bae2d4d3afb89a4b671759c08b739676c7dd7c7b268f1ef5823"
+  sha256 "4cdffe93f2c3d6be118ba8cb41c5330bb4d4d6c51ddb47ee23fff27533cf2290"
 
   depends_on "go" => :build
 
